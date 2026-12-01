@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-labelledby="t">
+  <title id="t">Impulsa Córdoba</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&amp;display=swap");
+    .w { font-family: "Big Shoulders Display", Impact, "Arial Narrow", sans-serif; text-transform: uppercase; }
+  </style>
+  <rect width="300" height="80" rx="12" fill="#1F04DB"/>
+  <!-- Marca: estela morada + flecha de impulso ámbar -->
+  <g transform="translate(22 12) scale(1.3)">
+    <polygon transform="translate(-4 4)" points="19,0 32,14 24,14 19,40 8,40 13,14 4,14" fill="#8C04DB"/>
+    <polygon points="19,0 32,14 24,14 19,40 8,40 13,14 4,14" fill="#DB8C04"/>
+  </g>
+  <text class="w" x="80" y="45" font-size="40" font-weight="900" fill="#FFFFFF">Impulsa</text>
+  <text class="w" x="81" y="66" font-size="19" font-weight="800" letter-spacing="4.6" fill="#FFFFFF">Córdoba</text>
+</svg>
